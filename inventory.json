@@ -1,21 +1,10 @@
 {
   "dealership": "Murray Kia Abbotsford",
-  "generated_at": "2026-11-18T22:15:43",
-  "vehicle_count": 144,
+  "generated_at": "2026-12-10T19:47:32",
+  "vehicle_count": 140,
   "currency": "CAD",
   "note": "Index of vehicles published by AiOptics. Each vehicle links to its full detail page, which carries the complete structured data (odometer, trim, color, stock, etc.).",
   "vehicles": [
-    {
-      "name": "2011 Kia Soul 1 owner! Service History! Timing Belt Done! AC!",
-      "vin": "KNDJT2A29B7724710",
-      "url": "https://willyml1979-dotcom.github.io/murray-kia-abbotsford-mirror/used/d38bfae96707.html",
-      "year": 2011,
-      "make": "Kia",
-      "model": "Soul",
-      "condition": "used",
-      "price": 5999.0,
-      "price_currency": "CAD"
-    },
     {
       "name": "2014 RAM 1500 Only 139,000km! 4x4! Carplay/Android NAVIGATION AC",
       "vin": "1C6RR7GT6ES288714",
@@ -24,18 +13,7 @@
       "make": "RAM",
       "model": "1500",
       "condition": "used",
-      "price": 17991.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2015 Kia Sorento 50,000km! Heated & Cooled Leather Seats! Navigation! Sunroof! Power Liftgate! New Tires! Power Seats",
-      "vin": "5XYKWDA77FG623497",
-      "url": "https://willyml1979-dotcom.github.io/murray-kia-abbotsford-mirror/used/213c0c3501b4.html",
-      "year": 2015,
-      "make": "Kia",
-      "model": "Sorento",
-      "condition": "used",
-      "price": 17991.0,
+      "price": 17774.0,
       "price_currency": "CAD"
     },
     {
@@ -50,17 +28,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2017 Kia Soul EX+ Low KM! Carplay NAV! Heated Seats and Steering",
-      "vin": "KNDJP3A54H7476945",
-      "url": "https://willyml1979-dotcom.github.io/murray-kia-abbotsford-mirror/used/a1e03d6b7427.html",
-      "year": 2017,
-      "make": "Kia",
-      "model": "Soul",
-      "condition": "used",
-      "price": 14991.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2018 Audi SQ5 Low KM! AWD! Smart Cruise! Nav! Power Liftgate!",
       "vin": "WA1C4AFY2J2153855",
       "url": "https://willyml1979-dotcom.github.io/murray-kia-abbotsford-mirror/used/738ac455e02a.html",
@@ -68,18 +35,18 @@
       "make": "Audi",
       "model": "SQ5 Low KM! AWD! Smart Cruise! Nav! Power Liftgate!",
       "condition": "used",
-      "price": 27991.0,
+      "price": 26999.0,
       "price_currency": "CAD"
     },
     {
-      "name": "2018 GMC Sierra 1500 SLE",
+      "name": "2018 GMC Sierra 1500 SLE! Gotham Rims! Carplay/Android Navigation! Crew Cab! 4x4!",
       "vin": "3GTU2MEC3JG106655",
       "url": "https://willyml1979-dotcom.github.io/murray-kia-abbotsford-mirror/used/a7cc931e9057.html",
       "year": 2018,
       "make": "GMC",
       "model": "Sierra 1500",
       "condition": "used",
-      "price": 29992.0,
+      "price": 29499.0,
       "price_currency": "CAD"
     },
     {
@@ -94,14 +61,14 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2018 Mitsubishi Outlander PHEV GT",
+      "name": "2018 Mitsubishi Outlander PHEV GT! Plug-In Hybrid! New Michelins! leather! Nav! Heated Seats!",
       "vin": "JA4J24A52JZ618976",
       "url": "https://willyml1979-dotcom.github.io/murray-kia-abbotsford-mirror/used/d492ef71c7d1.html",
       "year": 2018,
       "make": "Mitsubishi",
       "model": "Outlander PHEV",
       "condition": "used",
-      "price": 18992.0,
+      "price": 18799.0,
       "price_currency": "CAD"
     },
     {
@@ -112,18 +79,40 @@
       "make": "RAM",
       "model": "1500",
       "condition": "used",
-      "price": 12994.0,
+      "price": 12906.0,
       "price_currency": "CAD"
     },
     {
-      "name": "2019 Chevrolet Corvette Lowest Price in the Country!!!!! Available!",
-      "vin": "1G1YV3D76K5118940",
-      "url": "https://willyml1979-dotcom.github.io/murray-kia-abbotsford-mirror/used/22eb7e6c2e20.html",
+      "name": "2019 Chevrolet Silverado 1500 LT! Leather! Long Box! Heated Seats & Steering! Remote Start! Navigation!",
+      "vin": "1GCUYDED6KZ281409",
+      "url": "https://willyml1979-dotcom.github.io/murray-kia-abbotsford-mirror/used/abf919bef0d8.html",
       "year": 2019,
       "make": "Chevrolet",
-      "model": "Corvette",
+      "model": "Silverado 1500",
       "condition": "used",
-      "price": 68288.0,
+      "price": 32499.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2019 Ford F-150 5.0L!!!!",
+      "vin": "1FTEW1E54KFD05340",
+      "url": "https://willyml1979-dotcom.github.io/murray-kia-abbotsford-mirror/used/a68eb141560d.html",
+      "year": 2019,
+      "make": "Ford",
+      "model": "F-150 5.0L!!!!",
+      "condition": "used",
+      "price": 39991.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2019 Honda Civic Sedan Touring NO ACCIDENTS! BRAND NEW TIRES AND REAR BRAKES!",
+      "vin": "2HGFC1F93KH102776",
+      "url": "https://willyml1979-dotcom.github.io/murray-kia-abbotsford-mirror/used/89281ce5ebf4.html",
+      "year": 2019,
+      "make": "Honda",
+      "model": "Civic",
+      "condition": "used",
+      "price": 19991.0,
       "price_currency": "CAD"
     },
     {
@@ -134,29 +123,18 @@
       "make": "Kia",
       "model": "Sorento",
       "condition": "used",
-      "price": 27991.0,
+      "price": 26999.0,
       "price_currency": "CAD"
     },
     {
-      "name": "2019 Nissan Leaf Hatchback ",
-      "vin": "1N4AZ1CP8KC315967",
-      "url": "https://willyml1979-dotcom.github.io/murray-kia-abbotsford-mirror/used/8f2eebb6e62d.html",
-      "year": 2019,
-      "make": "Nissan",
-      "model": "Leaf Hatchback",
-      "condition": "used",
-      "price": 17981.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2019 Volkswagen Tiguan Comfortline",
+      "name": "2019 Volkswagen Tiguan Leather! Low km! $1000's in Accessories! Nav! Heated Seats!",
       "vin": "3VV2B7AXXKM172402",
       "url": "https://willyml1979-dotcom.github.io/murray-kia-abbotsford-mirror/used/84b9148ce035.html",
       "year": 2019,
       "make": "Volkswagen",
       "model": "Tiguan",
       "condition": "used",
-      "price": 18902.0,
+      "price": 17503.0,
       "price_currency": "CAD"
     },
     {
@@ -167,51 +145,40 @@
       "make": "Ford",
       "model": "F-150 Crew Cab 4x4! well Maintained! Hitch! Lane keep!",
       "condition": "used",
-      "price": 23999.0,
+      "price": 22994.0,
       "price_currency": "CAD"
     },
     {
-      "name": "2021 Ford F-150 ",
+      "name": "2021 Ford F-150 6 seats! Carplay/Android Navigation! Reverse Cam! Remote Start! Side Steps!",
       "vin": "1FTEW1EP8MFC10820",
       "url": "https://willyml1979-dotcom.github.io/murray-kia-abbotsford-mirror/used/0f65de269990.html",
       "year": 2021,
       "make": "Ford",
       "model": "F-150",
       "condition": "used",
-      "price": 27991.0,
+      "price": 27896.0,
       "price_currency": "CAD"
     },
     {
-      "name": "2021 Kia Seltos SX! Turbo! AWD! Smart Cruise! Leather! Sunroof!",
-      "vin": "KNDETCA21M7178110",
-      "url": "https://willyml1979-dotcom.github.io/murray-kia-abbotsford-mirror/used/c4eb4bb1470a.html",
+      "name": "2021 Ford F-150 XLT Crew Cab! 4x4!Remote Start! Forward Collision Avoidance! Carplay/Android NAVIGATION! AC!",
+      "vin": "1FTEW1EPXMFB18933",
+      "url": "https://willyml1979-dotcom.github.io/murray-kia-abbotsford-mirror/used/9bf9fa53a1f9.html",
       "year": 2021,
-      "make": "Kia",
-      "model": "Seltos",
+      "make": "Ford",
+      "model": "F-150",
       "condition": "used",
-      "price": 20807.0,
+      "price": 29899.0,
       "price_currency": "CAD"
     },
     {
-      "name": "2023 Chevrolet Silverado 1500 High Country 4x4! Crew! Loaded! Low km! Safety Pac",
-      "vin": "2GCUDJED9P1145155",
-      "url": "https://willyml1979-dotcom.github.io/murray-kia-abbotsford-mirror/used/dbb693114034.html",
-      "year": 2023,
-      "make": "Chevrolet",
-      "model": "Silverado 1500",
+      "name": "2021 Mazda CX-30 GS NO ACCIDENTS! APPLECARPLAY/ANDROID AUTO!! LOW KMS!! HEATED SEATS AND STEERING WHEEL!!!",
+      "vin": "3MVDMBCL9MM200352",
+      "url": "https://willyml1979-dotcom.github.io/murray-kia-abbotsford-mirror/used/bfb13af6a8e6.html",
+      "year": 2021,
+      "make": "Mazda",
+      "model": "CX-30",
       "condition": "used",
-      "price": 55553.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2023 Chevrolet Suburban 9 SEATS! LOW km! V8! Wheel Pack! carplay Nav!",
-      "vin": "1GNSKBED4PR453156",
-      "url": "https://willyml1979-dotcom.github.io/murray-kia-abbotsford-mirror/used/1c6cc017f974.html",
-      "year": 2023,
-      "make": "Chevrolet",
-      "model": "Suburban",
-      "condition": "used",
-      "price": 59304.0,
+      "price": 21991.0,
       "price_currency": "CAD"
     },
     {
@@ -237,25 +204,25 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2023 Kia Seltos ",
+      "name": "2023 Kia Seltos EX Premium! AWD! Heated and Cooled Seats! Sunroof! Navigation! Smart Cruise Control! Heated Steering Wheel!",
       "vin": "KNDERCAA2P7401118",
       "url": "https://willyml1979-dotcom.github.io/murray-kia-abbotsford-mirror/used/9d249afae816.html",
       "year": 2023,
       "make": "Kia",
       "model": "Seltos",
       "condition": "used",
-      "price": 24991.0,
+      "price": 25499.0,
       "price_currency": "CAD"
     },
     {
-      "name": "2023 RAM 1500 Classic Crew Cab SLT! Crew! 4x4! Remote Start! 6 seat! Cam! Hitch!",
-      "vin": "3C6RR7LG9PG620597",
-      "url": "https://willyml1979-dotcom.github.io/murray-kia-abbotsford-mirror/used/b0d4eaa01218.html",
+      "name": "2023 Kia Sportage Plug-in Hybrid SX! Plug In Hybrid! Low km! Loaded! 1 Owner! Heated & Cooled Seats! Sunroof! Adaptive Cruise Control! Power Liftgate!",
+      "vin": "KNDPXDAHXP7110044",
+      "url": "https://willyml1979-dotcom.github.io/murray-kia-abbotsford-mirror/used/7848365f72c2.html",
       "year": 2023,
-      "make": "RAM",
-      "model": "1500 Classic",
+      "make": "Kia",
+      "model": "Sportage Plug-In Hybrid",
       "condition": "used",
-      "price": 31999.0,
+      "price": 42499.0,
       "price_currency": "CAD"
     },
     {
@@ -266,7 +233,7 @@
       "make": "Toyota",
       "model": "Tacoma",
       "condition": "used",
-      "price": 47809.0,
+      "price": 45999.0,
       "price_currency": "CAD"
     },
     {
@@ -292,14 +259,14 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2024 GMC Savana 2500 Cargo Van 2500 Cargo! 15k km!Auto! AC! Remote start! Camera",
-      "vin": "1GTW7AFP8R1253848",
-      "url": "https://willyml1979-dotcom.github.io/murray-kia-abbotsford-mirror/used/e01ac330f0f7.html",
+      "name": "2024 Ford Transit Cargo Van 3500HD! DRW Dually! Low KM! Smart Cruise Control! Remote Start! Reverse Camera!",
+      "vin": "1FTRU8XG1RKB69233",
+      "url": "https://willyml1979-dotcom.github.io/murray-kia-abbotsford-mirror/used/53777de21557.html",
       "year": 2024,
-      "make": "GMC",
-      "model": "Savana",
+      "make": "Ford",
+      "model": "Transit Cargo",
       "condition": "used",
-      "price": 40703.0,
+      "price": 52991.0,
       "price_currency": "CAD"
     },
     {
@@ -310,7 +277,7 @@
       "make": "Kia",
       "model": "EV6",
       "condition": "used",
-      "price": 38713.0,
+      "price": 37999.0,
       "price_currency": "CAD"
     },
     {
@@ -325,17 +292,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2024 Kia Sportage Sunroof! Power Tailgate! Heated & Cooled Leather!",
-      "vin": "KNDPVCDF1R7219022",
-      "url": "https://willyml1979-dotcom.github.io/murray-kia-abbotsford-mirror/used/83b0eb79e76d.html",
-      "year": 2024,
-      "make": "Kia",
-      "model": "Sportage",
-      "condition": "used",
-      "price": 29486.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2024 Kia Telluride X-Line! 1 owner! Only 41,000km! Captain Seats! Nav",
       "vin": "5XYP5DGCXRG483107",
       "url": "https://willyml1979-dotcom.github.io/murray-kia-abbotsford-mirror/used/ad85b3789e8f.html",
@@ -343,29 +299,29 @@
       "make": "Kia",
       "model": "Telluride",
       "condition": "used",
-      "price": 49812.0,
+      "price": 48499.0,
       "price_currency": "CAD"
     },
     {
-      "name": "2024 Mazda CX-90 MHEV Mild Hybrid! Sunroof! Leather! Smart Cruise! Nav!",
-      "vin": "JM3KKCHD0R1146196",
-      "url": "https://willyml1979-dotcom.github.io/murray-kia-abbotsford-mirror/used/c2c12f9ea88c.html",
-      "year": 2024,
-      "make": "Mazda",
-      "model": "CX-90 MHEV",
-      "condition": "used",
-      "price": 35999.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2024 Mazda CX-90 MHEV GS",
+      "name": "2024 Mazda CX-90 MHEV GS! AWD! Hybrid! 7 seats! Heated Seats! Carplay/Android NAVIGATION! 3 zone AC! Reverse Camera! Smart Cruise! Safety!",
       "vin": "JM3KKBHD1R1185633",
       "url": "https://willyml1979-dotcom.github.io/murray-kia-abbotsford-mirror/used/2efa3047638b.html",
       "year": 2024,
       "make": "Mazda",
       "model": "CX-90 MHEV",
       "condition": "used",
-      "price": 35991.0,
+      "price": 34999.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2024 Mitsubishi Eclipse Cross SE!Low km! AWD! Power Liftgate! Heated Seats & Steering Wheel! Carplay/Android NAVIGATION! Camera! Autonomous Braking!",
+      "vin": "JA4ATVAA1RZ600464",
+      "url": "https://willyml1979-dotcom.github.io/murray-kia-abbotsford-mirror/used/5869b955d73a.html",
+      "year": 2024,
+      "make": "Mitsubishi",
+      "model": "Eclipse Cross",
+      "condition": "used",
+      "price": 24991.0,
       "price_currency": "CAD"
     },
     {
@@ -376,18 +332,7 @@
       "make": "Hyundai",
       "model": "Tucson AWD! Remote Start! Smart Cruise! NAV! Heated Seats",
       "condition": "used",
-      "price": 29809.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2025 Kia EV9 No Luxury Tax! Loaded! Cooled seats! Bose Stereo!",
-      "vin": "KNDAEFS57S6059676",
-      "url": "https://willyml1979-dotcom.github.io/murray-kia-abbotsford-mirror/used/061dd0085a0d.html",
-      "year": 2025,
-      "make": "Kia",
-      "model": "EV9",
-      "condition": "used",
-      "price": 70443.0,
+      "price": 28367.0,
       "price_currency": "CAD"
     },
     {
@@ -435,17 +380,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2025 Toyota RAV4 Sunroof! AWD! Low km! Nav! Smart Cruise! Lane keep",
-      "vin": "2T3R1RFV0SC558846",
-      "url": "https://willyml1979-dotcom.github.io/murray-kia-abbotsford-mirror/used/6667484ad7e5.html",
-      "year": 2025,
-      "make": "Toyota",
-      "model": "RAV4",
-      "condition": "used",
-      "price": 39999.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2026 Ford Bronco Sport Outerbanks AWD! Heated Seats! Nav! low km!",
       "vin": "3FMCR9CN4TRE09911",
       "url": "https://willyml1979-dotcom.github.io/murray-kia-abbotsford-mirror/used/28b6a229a865.html",
@@ -454,6 +388,17 @@
       "model": "Bronco Sport",
       "condition": "used",
       "price": 36494.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2026 Kia K4 EX ONLY 3066KMS!!!! CERTIFIED! SAVE $$$",
+      "vin": "3KPFU4DE8TE306483",
+      "url": "https://willyml1979-dotcom.github.io/murray-kia-abbotsford-mirror/used/a02aa4b334ee.html",
+      "year": 2026,
+      "make": "Kia",
+      "model": "K4",
+      "condition": "used",
+      "price": 25991.0,
       "price_currency": "CAD"
     },
     {
@@ -530,18 +475,7 @@
       "make": "Kia",
       "model": "K4",
       "condition": "new",
-      "price": 29380.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Kia K4 LX Steel Grey",
-      "vin": "3KPFT4DE8TE411530",
-      "url": "https://willyml1979-dotcom.github.io/murray-kia-abbotsford-mirror/new/0f3ac3d96699.html",
-      "year": 2026,
-      "make": "Kia",
-      "model": "K4",
-      "condition": "new",
-      "price": 26580.0,
+      "price": 28880.0,
       "price_currency": "CAD"
     },
     {
@@ -556,28 +490,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2026 Kia Niro EV WIND+ Snow White Pearl",
-      "vin": "KNDCR3L12T5147873",
-      "url": "https://willyml1979-dotcom.github.io/murray-kia-abbotsford-mirror/new/59e76e777d22.html",
-      "year": 2026,
-      "make": "Kia",
-      "model": "Niro EV",
-      "condition": "new",
-      "price": 50945.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Kia Niro EV WIND Mineral Blue",
-      "vin": "KNDCP3L12T5156403",
-      "url": "https://willyml1979-dotcom.github.io/murray-kia-abbotsford-mirror/new/99b2662698b8.html",
-      "year": 2026,
-      "make": "Kia",
-      "model": "Niro EV",
-      "condition": "new",
-      "price": 42945.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2026 Kia Niro EV WIND+ Aurora Black Pearl",
       "vin": "KNDCR3L13T5158882",
       "url": "https://willyml1979-dotcom.github.io/murray-kia-abbotsford-mirror/new/f6f625cd66e1.html",
@@ -585,7 +497,7 @@
       "make": "Kia",
       "model": "Niro EV",
       "condition": "new",
-      "price": 50695.0,
+      "price": 45695.0,
       "price_currency": "CAD"
     },
     {
@@ -607,51 +519,18 @@
       "make": "Kia",
       "model": "Niro EV",
       "condition": "new",
-      "price": 50945.0,
+      "price": 45945.0,
       "price_currency": "CAD"
     },
     {
-      "name": "2026 Kia Niro EV WAVE Interstellar Grey",
-      "vin": "KNDCT3L10T5158713",
-      "url": "https://willyml1979-dotcom.github.io/murray-kia-abbotsford-mirror/new/a94c37a03d1a.html",
+      "name": "2026 Kia Niro EV WIND+ Mineral Blue",
+      "vin": "KNDCR3L10T5156328",
+      "url": "https://willyml1979-dotcom.github.io/murray-kia-abbotsford-mirror/new/cf963bb5b990.html",
       "year": 2026,
       "make": "Kia",
       "model": "Niro EV",
       "condition": "new",
-      "price": 48945.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Kia Niro EV WIND+ Interstellar Grey",
-      "vin": "KNDCR3L1XT5156711",
-      "url": "https://willyml1979-dotcom.github.io/murray-kia-abbotsford-mirror/new/3615fc2c923a.html",
-      "year": 2026,
-      "make": "Kia",
-      "model": "Niro EV",
-      "condition": "new",
-      "price": 50945.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Kia Niro EV WAVE Interstellar Grey",
-      "vin": "KNDCT3L15T5162871",
-      "url": "https://willyml1979-dotcom.github.io/murray-kia-abbotsford-mirror/new/eae85e0df2f2.html",
-      "year": 2026,
-      "make": "Kia",
-      "model": "Niro EV",
-      "condition": "new",
-      "price": 48980.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Kia Niro EV WAVE Cityscape Green",
-      "vin": "KNDCT3L15T5162918",
-      "url": "https://willyml1979-dotcom.github.io/murray-kia-abbotsford-mirror/new/c257e92a4455.html",
-      "year": 2026,
-      "make": "Kia",
-      "model": "Niro EV",
-      "condition": "new",
-      "price": 48980.0,
+      "price": 45980.0,
       "price_currency": "CAD"
     },
     {
@@ -663,28 +542,6 @@
       "model": "Niro Hybrid",
       "condition": "new",
       "price": 41895.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Kia Niro Hybrid SX Cityscape Green",
-      "vin": "KNDCT3LE0T5379151",
-      "url": "https://willyml1979-dotcom.github.io/murray-kia-abbotsford-mirror/new/ca66586f8eac.html",
-      "year": 2026,
-      "make": "Kia",
-      "model": "Niro Hybrid",
-      "condition": "new",
-      "price": 41895.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Kia Niro Hybrid LX Snow White Pearl",
-      "vin": "KNDCP3LE8T5382853",
-      "url": "https://willyml1979-dotcom.github.io/murray-kia-abbotsford-mirror/new/a6c50a1de1cf.html",
-      "year": 2026,
-      "make": "Kia",
-      "model": "Niro Hybrid",
-      "condition": "new",
-      "price": 33195.0,
       "price_currency": "CAD"
     },
     {
@@ -765,17 +622,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2026 Kia Sportage X-LINE LIMITED Snow White Pearl",
-      "vin": "KNDPXCDF1T7496920",
-      "url": "https://willyml1979-dotcom.github.io/murray-kia-abbotsford-mirror/new/b90e101f0743.html",
-      "year": 2026,
-      "make": "Kia",
-      "model": "Sportage",
-      "condition": "new",
-      "price": 42830.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2026 Kia Sportage EX Snow White Pearl",
       "vin": "KNDPVCDF7T7499049",
       "url": "https://willyml1979-dotcom.github.io/murray-kia-abbotsford-mirror/new/62a3c15d3bbc.html",
@@ -843,17 +689,6 @@
     },
     {
       "name": "2026 Kia Sportage EX PREMIUM Steel Grey",
-      "vin": "KNDPVCDF5T7519086",
-      "url": "https://willyml1979-dotcom.github.io/murray-kia-abbotsford-mirror/new/8047c0dd63e6.html",
-      "year": 2026,
-      "make": "Kia",
-      "model": "Sportage",
-      "condition": "new",
-      "price": 43695.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Kia Sportage EX PREMIUM Steel Grey",
       "vin": "KNDPVCDF8T7530521",
       "url": "https://willyml1979-dotcom.github.io/murray-kia-abbotsford-mirror/new/bcdc9d042af0.html",
       "year": 2026,
@@ -875,17 +710,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2026 Kia Sportage X-LINE LIMITED Jungle Green",
-      "vin": "KNDPXCDF7T7502042",
-      "url": "https://willyml1979-dotcom.github.io/murray-kia-abbotsford-mirror/new/3235991c09cc.html",
-      "year": 2026,
-      "make": "Kia",
-      "model": "Sportage",
-      "condition": "new",
-      "price": 46162.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2026 Kia Sportage EX PREMIUM Snow White Pearl",
       "vin": "KNDPVCDF3T7475959",
       "url": "https://willyml1979-dotcom.github.io/murray-kia-abbotsford-mirror/new/685c9744ea30.html",
@@ -893,18 +717,29 @@
       "make": "Kia",
       "model": "Sportage",
       "condition": "new",
-      "price": 44295.0,
+      "price": 41230.0,
       "price_currency": "CAD"
     },
     {
-      "name": "2026 Kia Sportage X-LINE LIMITED Jungle Green",
-      "vin": "KNDPXCDFXT7502178",
-      "url": "https://willyml1979-dotcom.github.io/murray-kia-abbotsford-mirror/new/cbc093c5d273.html",
+      "name": "2026 Kia Sportage EX PREMIUM Snow White Pearl",
+      "vin": "KNDPVCDF8T7519115",
+      "url": "https://willyml1979-dotcom.github.io/murray-kia-abbotsford-mirror/new/c07e698f60bb.html",
       "year": 2026,
       "make": "Kia",
       "model": "Sportage",
       "condition": "new",
-      "price": 47230.0,
+      "price": 41524.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Kia Carnival LX+, ULTRA LOW KMS!! CERTIFIED! ALMOST BRAND NEW!!",
+      "vin": "KNDNB5K37V6670315",
+      "url": "https://willyml1979-dotcom.github.io/murray-kia-abbotsford-mirror/used/6d1d42ec40e3.html",
+      "year": 2027,
+      "make": "Kia",
+      "model": "Carnival",
+      "condition": "used",
+      "price": 44991.0,
       "price_currency": "CAD"
     },
     {
@@ -952,17 +787,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2027 Kia Carnival EX+ Snow White Pearl",
-      "vin": "KNDNC5K30V6659086",
-      "url": "https://willyml1979-dotcom.github.io/murray-kia-abbotsford-mirror/new/4ad61b8cec92.html",
-      "year": 2027,
-      "make": "Kia",
-      "model": "Carnival",
-      "condition": "new",
-      "price": 53730.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2027 Kia Carnival LX Snow White Pearl",
       "vin": "KNDNB5K31V6658161",
       "url": "https://willyml1979-dotcom.github.io/murray-kia-abbotsford-mirror/new/f0708a7f219f.html",
@@ -971,17 +795,6 @@
       "model": "Carnival",
       "condition": "new",
       "price": 45330.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2027 Kia Carnival SX+ Aurora Black",
-      "vin": "KNDNE5K37V6658558",
-      "url": "https://willyml1979-dotcom.github.io/murray-kia-abbotsford-mirror/new/a6a2f2d6754c.html",
-      "year": 2027,
-      "make": "Kia",
-      "model": "Carnival",
-      "condition": "new",
-      "price": 57322.0,
       "price_currency": "CAD"
     },
     {
@@ -996,9 +809,53 @@
       "price_currency": "CAD"
     },
     {
+      "name": "2027 Kia Carnival EX Thunder Grey",
+      "vin": "KNDNC5K34V6680622",
+      "url": "https://willyml1979-dotcom.github.io/murray-kia-abbotsford-mirror/new/3db400308e61.html",
+      "year": 2027,
+      "make": "Kia",
+      "model": "Carnival",
+      "condition": "new",
+      "price": 51730.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Kia Carnival SX Storm Blue",
+      "vin": "KNDNE5K31V6680409",
+      "url": "https://willyml1979-dotcom.github.io/murray-kia-abbotsford-mirror/new/af787b7da9b1.html",
+      "year": 2027,
+      "make": "Kia",
+      "model": "Carnival",
+      "condition": "new",
+      "price": 56730.0,
+      "price_currency": "CAD"
+    },
+    {
       "name": "2027 Kia EV3 GT-LINE LIMITED Radiant Red",
       "vin": "3KMDEDDC8VE004730",
       "url": "https://willyml1979-dotcom.github.io/murray-kia-abbotsford-mirror/new/6e84cd55d24d.html",
+      "year": 2027,
+      "make": "Kia",
+      "model": "EV3",
+      "condition": "new",
+      "price": 55030.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Kia EV3 LIGHT Interstellar Grey",
+      "vin": "3KMDA3DB4VE009288",
+      "url": "https://willyml1979-dotcom.github.io/murray-kia-abbotsford-mirror/new/996bf227abdd.html",
+      "year": 2027,
+      "make": "Kia",
+      "model": "EV3",
+      "condition": "new",
+      "price": 39530.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Kia EV3 GT-LINE LIMITED Snow White Pearl",
+      "vin": "3KMDEDDC7VE007067",
+      "url": "https://willyml1979-dotcom.github.io/murray-kia-abbotsford-mirror/new/2a575173c108.html",
       "year": 2027,
       "make": "Kia",
       "model": "EV3",
@@ -1040,17 +897,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2027 Kia EV5 LAND Ivory Silver",
-      "vin": "KNDH4DDE5V7066272",
-      "url": "https://willyml1979-dotcom.github.io/murray-kia-abbotsford-mirror/new/42af7b7f86f5.html",
-      "year": 2027,
-      "make": "Kia",
-      "model": "EV5",
-      "condition": "new",
-      "price": 54730.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2027 Kia EV5 WIND Gravity Grey",
       "vin": "KNDH3DDEXV7066013",
       "url": "https://willyml1979-dotcom.github.io/murray-kia-abbotsford-mirror/new/dda596b3fc10.html",
@@ -1062,17 +908,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2027 Kia EV5 LAND Gravity Grey",
-      "vin": "KNDH4DDE4V7064514",
-      "url": "https://willyml1979-dotcom.github.io/murray-kia-abbotsford-mirror/new/32de8ead8005.html",
-      "year": 2027,
-      "make": "Kia",
-      "model": "EV5",
-      "condition": "new",
-      "price": 54730.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2027 Kia EV5 WIND Fusion Black",
       "vin": "KNDH3DDE4V7068565",
       "url": "https://willyml1979-dotcom.github.io/murray-kia-abbotsford-mirror/new/a563cff4d659.html",
@@ -1081,6 +916,17 @@
       "model": "EV5",
       "condition": "new",
       "price": 52280.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Kia EV5 LAND Iceburg Green",
+      "vin": "KNDH44DA1V7072664",
+      "url": "https://willyml1979-dotcom.github.io/murray-kia-abbotsford-mirror/new/587c87504171.html",
+      "year": 2027,
+      "make": "Kia",
+      "model": "EV5",
+      "condition": "new",
+      "price": 52230.0,
       "price_currency": "CAD"
     },
     {
@@ -1106,6 +952,72 @@
       "price_currency": "CAD"
     },
     {
+      "name": "2027 Kia EV9 LAND W/PLUS NIGHTSKY PKG Pebble Grey",
+      "vin": "KNDADFS57V6089509",
+      "url": "https://willyml1979-dotcom.github.io/murray-kia-abbotsford-mirror/new/32fd5a2fe991.html",
+      "year": 2027,
+      "make": "Kia",
+      "model": "EV9 LAND W/PLUS NIGHTSKY PKG Pebble Grey",
+      "condition": "new",
+      "price": 73530.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Kia EV9 LAND W/PLUS NIGHTSKY PKG Snow White Pearl",
+      "vin": "KNDADFS58V6089678",
+      "url": "https://willyml1979-dotcom.github.io/murray-kia-abbotsford-mirror/new/233dce3a85d2.html",
+      "year": 2027,
+      "make": "Kia",
+      "model": "EV9 LAND W/PLUS NIGHTSKY PKG Snow White Pearl",
+      "condition": "new",
+      "price": 73530.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Kia EV9 LAND Aurora Black Pearl",
+      "vin": "KNDAFFS5XV6090101",
+      "url": "https://willyml1979-dotcom.github.io/murray-kia-abbotsford-mirror/new/4b7a34790f07.html",
+      "year": 2027,
+      "make": "Kia",
+      "model": "EV9",
+      "condition": "new",
+      "price": 67280.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Kia K4 Hatchback LX Morning Haze",
+      "vin": "3KPFT5DE9VE447011",
+      "url": "https://willyml1979-dotcom.github.io/murray-kia-abbotsford-mirror/new/23596646dc34.html",
+      "year": 2027,
+      "make": "Kia",
+      "model": "K4",
+      "condition": "new",
+      "price": 27280.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Kia K4 Hatchback LX Snow White Pearl",
+      "vin": "3KPFT5DEXVE446059",
+      "url": "https://willyml1979-dotcom.github.io/murray-kia-abbotsford-mirror/new/d4e0713ab195.html",
+      "year": 2027,
+      "make": "Kia",
+      "model": "K4",
+      "condition": "new",
+      "price": 27280.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Kia K4 Hatchback EX Morning Haze",
+      "vin": "3KPFX5DE8VE460966",
+      "url": "https://willyml1979-dotcom.github.io/murray-kia-abbotsford-mirror/new/494a94279c55.html",
+      "year": 2027,
+      "make": "Kia",
+      "model": "K4",
+      "condition": "new",
+      "price": 30080.0,
+      "price_currency": "CAD"
+    },
+    {
       "name": "2027 Kia K4 LX Aurora Black Pearl",
       "vin": "3KPFT4DE8VE416665",
       "url": "https://willyml1979-dotcom.github.io/murray-kia-abbotsford-mirror/new/0c20ca7ca38b.html",
@@ -1124,7 +1036,7 @@
       "make": "Kia",
       "model": "K4",
       "condition": "new",
-      "price": 34580.0,
+      "price": 34330.0,
       "price_currency": "CAD"
     },
     {
@@ -1139,17 +1051,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2027 Kia K4 LX Morning Haze",
-      "vin": "3KPFT5DE9VE447011",
-      "url": "https://willyml1979-dotcom.github.io/murray-kia-abbotsford-mirror/new/525d9ef8c889.html",
-      "year": 2027,
-      "make": "Kia",
-      "model": "K4",
-      "condition": "new",
-      "price": 27280.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2027 Kia K4 EX Aurora Black Pearl",
       "vin": "3KPFU4DE4VE446310",
       "url": "https://willyml1979-dotcom.github.io/murray-kia-abbotsford-mirror/new/6f633c2a7025.html",
@@ -1161,14 +1062,58 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2027 Kia K4 LX Snow White Pearl",
-      "vin": "3KPFT5DEXVE446059",
-      "url": "https://willyml1979-dotcom.github.io/murray-kia-abbotsford-mirror/new/437bdb8b1faa.html",
+      "name": "2027 Kia K4 EX+ Steel Grey",
+      "vin": "3KPFU4DE8VE434726",
+      "url": "https://willyml1979-dotcom.github.io/murray-kia-abbotsford-mirror/new/1a0ee86a9405.html",
       "year": 2027,
       "make": "Kia",
       "model": "K4",
       "condition": "new",
-      "price": 27280.0,
+      "price": 31080.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Kia K4 GT-LINE TURBO LIMITED Snow White Pearl",
+      "vin": "3KPFW4DC0VE465378",
+      "url": "https://willyml1979-dotcom.github.io/murray-kia-abbotsford-mirror/new/1d79f99e6ae6.html",
+      "year": 2027,
+      "make": "Kia",
+      "model": "K4",
+      "condition": "new",
+      "price": 37580.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Kia K4 GT-LINE TURBO LIMITED Snow White Pearl",
+      "vin": "3KPFW4DC2VE465303",
+      "url": "https://willyml1979-dotcom.github.io/murray-kia-abbotsford-mirror/new/b97acb9da6b7.html",
+      "year": 2027,
+      "make": "Kia",
+      "model": "K4",
+      "condition": "new",
+      "price": 37580.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Kia PV5 Cargo BASIC Clear White",
+      "vin": "KNCWC4U15V5065890",
+      "url": "https://willyml1979-dotcom.github.io/murray-kia-abbotsford-mirror/new/7784377adb80.html",
+      "year": 2027,
+      "make": "Kia",
+      "model": "PV5 Cargo BASIC Clear White",
+      "condition": "new",
+      "price": 49530.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Kia PV5 Cargo BASIC Deep Navy",
+      "vin": "KNCWC4U13V5073499",
+      "url": "https://willyml1979-dotcom.github.io/murray-kia-abbotsford-mirror/new/178586a89905.html",
+      "year": 2027,
+      "make": "Kia",
+      "model": "PV5 Cargo BASIC Deep Navy",
+      "condition": "new",
+      "price": 49530.0,
       "price_currency": "CAD"
     },
     {
@@ -1202,17 +1147,6 @@
       "model": "Seltos",
       "condition": "new",
       "price": 32980.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2027 Kia Seltos EX Snow White Pearl",
-      "vin": "KNDECCD39V5018820",
-      "url": "https://willyml1979-dotcom.github.io/murray-kia-abbotsford-mirror/new/7d54c240f732.html",
-      "year": 2027,
-      "make": "Kia",
-      "model": "Seltos",
-      "condition": "new",
-      "price": 35980.0,
       "price_currency": "CAD"
     },
     {
@@ -1268,17 +1202,6 @@
       "model": "Seltos",
       "condition": "new",
       "price": 30980.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2027 Kia Seltos EX Interstellar Grey",
-      "vin": "KNDECCD38V5032711",
-      "url": "https://willyml1979-dotcom.github.io/murray-kia-abbotsford-mirror/new/a10f9beebafa.html",
-      "year": 2027,
-      "make": "Kia",
-      "model": "Seltos",
-      "condition": "new",
-      "price": 35980.0,
       "price_currency": "CAD"
     },
     {
@@ -1355,7 +1278,18 @@
       "make": "Kia",
       "model": "Sorento Hybrid",
       "condition": "new",
-      "price": 57580.0,
+      "price": 58580.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Kia Sorento Plug-In Hybrid SX Mineral Blue",
+      "vin": "KNDRMDJH3V5584301",
+      "url": "https://willyml1979-dotcom.github.io/murray-kia-abbotsford-mirror/new/7d23fe32005a.html",
+      "year": 2027,
+      "make": "Kia",
+      "model": "Sorento Plug-In Hybrid",
+      "condition": "new",
+      "price": 63480.0,
       "price_currency": "CAD"
     },
     {
@@ -1403,28 +1337,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2027 Kia Sportage Hybrid EX Heritage Blue",
-      "vin": "KNDPVDDG6V7444562",
-      "url": "https://willyml1979-dotcom.github.io/murray-kia-abbotsford-mirror/new/1e4228500e89.html",
-      "year": 2027,
-      "make": "Kia",
-      "model": "Sportage Hybrid",
-      "condition": "new",
-      "price": 43680.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2027 Kia Sportage Hybrid EX PREMIUM Heritage Blue",
-      "vin": "KNDPVDDG1V7455324",
-      "url": "https://willyml1979-dotcom.github.io/murray-kia-abbotsford-mirror/new/3a2ccfa654db.html",
-      "year": 2027,
-      "make": "Kia",
-      "model": "Sportage Hybrid",
-      "condition": "new",
-      "price": 42830.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2027 Kia Sportage Hybrid SX Heritage Blue",
       "vin": "KNDPXDDG8V7455931",
       "url": "https://willyml1979-dotcom.github.io/murray-kia-abbotsford-mirror/new/2e70e4b6161e.html",
@@ -1443,18 +1355,7 @@
       "make": "Kia",
       "model": "Sportage Hybrid",
       "condition": "new",
-      "price": 50680.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2027 Kia Sportage Hybrid SX Steel Grey",
-      "vin": "KNDPXDDG6V7462523",
-      "url": "https://willyml1979-dotcom.github.io/murray-kia-abbotsford-mirror/new/d2c0a5508707.html",
-      "year": 2027,
-      "make": "Kia",
-      "model": "Sportage Hybrid",
-      "condition": "new",
-      "price": 50680.0,
+      "price": 50180.0,
       "price_currency": "CAD"
     },
     {
@@ -1469,17 +1370,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2027 Kia Sportage Hybrid SX Wolf Grey",
-      "vin": "KNDPXDDGXV7466333",
-      "url": "https://willyml1979-dotcom.github.io/murray-kia-abbotsford-mirror/new/571fe830375c.html",
-      "year": 2027,
-      "make": "Kia",
-      "model": "Sportage Hybrid",
-      "condition": "new",
-      "price": 50680.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2027 Kia Sportage Hybrid EX PREMIUM Heritage Blue",
       "vin": "KNDPVDDG4V7465684",
       "url": "https://willyml1979-dotcom.github.io/murray-kia-abbotsford-mirror/new/de5b00455ea0.html",
@@ -1487,18 +1377,7 @@
       "make": "Kia",
       "model": "Sportage Hybrid",
       "condition": "new",
-      "price": 47180.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2027 Kia Sportage Hybrid SX Wolf Grey",
-      "vin": "KNDPXDDG4V7469289",
-      "url": "https://willyml1979-dotcom.github.io/murray-kia-abbotsford-mirror/new/8d2759b8b679.html",
-      "year": 2027,
-      "make": "Kia",
-      "model": "Sportage Hybrid",
-      "condition": "new",
-      "price": 50180.0,
+      "price": 46680.0,
       "price_currency": "CAD"
     },
     {
@@ -1509,7 +1388,7 @@
       "make": "Kia",
       "model": "Sportage Hybrid",
       "condition": "new",
-      "price": 50680.0,
+      "price": 50180.0,
       "price_currency": "CAD"
     },
     {
@@ -1557,6 +1436,61 @@
       "price_currency": "CAD"
     },
     {
+      "name": "2027 Kia Sportage Hybrid EX PREMIUM Heritage Blue",
+      "vin": "KNDPVDDGXV7491870",
+      "url": "https://willyml1979-dotcom.github.io/murray-kia-abbotsford-mirror/new/8f1e5dc9a08f.html",
+      "year": 2027,
+      "make": "Kia",
+      "model": "Sportage Hybrid",
+      "condition": "new",
+      "price": 46680.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Kia Sportage Hybrid SX Snow White Pearl",
+      "vin": "KNDPXDDG8V7491232",
+      "url": "https://willyml1979-dotcom.github.io/murray-kia-abbotsford-mirror/new/9ef067a0d2c7.html",
+      "year": 2027,
+      "make": "Kia",
+      "model": "Sportage Hybrid",
+      "condition": "new",
+      "price": 50180.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Kia Sportage Hybrid SX Heritage Blue",
+      "vin": "KNDPXDDG8V7491473",
+      "url": "https://willyml1979-dotcom.github.io/murray-kia-abbotsford-mirror/new/4b525df7524b.html",
+      "year": 2027,
+      "make": "Kia",
+      "model": "Sportage Hybrid",
+      "condition": "new",
+      "price": 50180.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Kia Sportage Hybrid SX Wolf Grey",
+      "vin": "KNDPXDDG1V7491265",
+      "url": "https://willyml1979-dotcom.github.io/murray-kia-abbotsford-mirror/new/e3fc7176f146.html",
+      "year": 2027,
+      "make": "Kia",
+      "model": "Sportage Hybrid",
+      "condition": "new",
+      "price": 50180.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Kia Sportage Hybrid EX PREMIUM Gravity Grey",
+      "vin": "KNDPVDDG0V7462989",
+      "url": "https://willyml1979-dotcom.github.io/murray-kia-abbotsford-mirror/new/975c3622a3db.html",
+      "year": 2027,
+      "make": "Kia",
+      "model": "Sportage Hybrid",
+      "condition": "new",
+      "price": 44846.0,
+      "price_currency": "CAD"
+    },
+    {
       "name": "2027 Kia Sportage Plug-in Hybrid SX Heritage Blue",
       "vin": "KNDPXDDH9V7464601",
       "url": "https://willyml1979-dotcom.github.io/murray-kia-abbotsford-mirror/new/c1117c298e7c.html",
@@ -1582,6 +1516,28 @@
       "name": "2027 Kia Sportage X-LINE LIMITED Steel Grey",
       "vin": "KNDPXCDF8V7549776",
       "url": "https://willyml1979-dotcom.github.io/murray-kia-abbotsford-mirror/new/eef5ae441dd6.html",
+      "year": 2027,
+      "make": "Kia",
+      "model": "Sportage",
+      "condition": "new",
+      "price": 48430.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Kia Sportage LX Steel Grey",
+      "vin": "KNDPU3DF1V7566041",
+      "url": "https://willyml1979-dotcom.github.io/murray-kia-abbotsford-mirror/new/71913af6f1f4.html",
+      "year": 2027,
+      "make": "Kia",
+      "model": "Sportage",
+      "condition": "new",
+      "price": 35030.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2027 Kia Sportage X-LINE LIMITED Snow White Pearl",
+      "vin": "KNDPXCDF0V7566457",
+      "url": "https://willyml1979-dotcom.github.io/murray-kia-abbotsford-mirror/new/99934adaa656.html",
       "year": 2027,
       "make": "Kia",
       "model": "Sportage",
